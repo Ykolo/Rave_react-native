@@ -1,0 +1,33 @@
+{
+  "name": "rave-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "@expo/vector-icons": "^15.0.2",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-navigation/material-top-tabs": "^7.4.28",
+    "@react-navigation/native": "^7.2.5",
+    "@reduxjs/toolkit": "^2.12.0",
+    "expo": "~56.0.8",
+    "expo-asset": "~56.0.15",
+    "expo-audio": "~56.0.11",
+    "expo-document-picker": "~56.0.4",
+    "expo-file-system": "~56.0.7",
+    "expo-status-bar": "~56.0.4",
+    "react": "19.2.3",
+    "react-native": "0.85.3",
+    "react-native-pager-view": "8.0.1",
+    "react-native-safe-area-context": "~5.7.0",
+    "react-native-screens": "4.25.2",
+    "react-native-tab-view": "^4.3.0",
+    "react-redux": "^9.3.0",
+    "redux-persist": "^6.0.0"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "private": true
+}
